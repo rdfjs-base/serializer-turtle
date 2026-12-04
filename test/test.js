@@ -37,7 +37,8 @@ const tests = [
   'named-nodes',
   'object-multi-type',
   'prefix',
-  'type'
+  'type',
+  'type-only'
 ]
 
 const options = {
